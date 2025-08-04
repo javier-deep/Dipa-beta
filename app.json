@@ -4,7 +4,7 @@
     "slug": "Dipa-app",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.jpg",
+    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": false,
     "experiments": {
@@ -26,10 +26,9 @@
       }
     },
     "android": {
-      "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.jpg",
-        "backgroundColor": "#ffffff"
-      },
+      
+      
+      
       "permissions": [
         "android.permission.CAMERA",
         "android.permission.RECORD_AUDIO",
